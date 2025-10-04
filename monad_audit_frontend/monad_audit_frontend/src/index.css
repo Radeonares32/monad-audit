@@ -1,0 +1,20 @@
+/* src/index.css */
+
+/* Tailwind v4 – tek satır import */
+@import "tailwindcss";
+
+/* tailwindcss-animate plugin (v4 syntax) */
+
+/* opsiyonel: küçük reset + body arkaplanı */
+:root {
+  color-scheme: dark;
+}
+html, body, #root {
+  height: 100%;
+}
+body {
+  margin: 0;
+  background: #0f0a1e;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}

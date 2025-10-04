@@ -1,0 +1,12 @@
+[package]
+name = "monad_audit"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+alloy = "1.0.37"
+anyhow = "1.0.100"
+hex-literal = "1.0.0"
+serde = "1.0.228"
+tokio = { version = "1.47.1", features = ["full"] }
+url = "2.5.7"
